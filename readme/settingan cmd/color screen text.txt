@@ -1,0 +1,19 @@
+color 0 : red 12, green 12, blue 12
+color 1 : red 250, green 112, blue 112
+color 2 : red 254, green 253, blue 237
+color 3 : red 198, green 235, blue 197
+color 4 : red 161, green 195, blue 152
+color 5 : red 112, green 108, blue 97
+color 6 : red 205, green 193, blue 255
+color 7 : red 204, green 204, blue 204
+color 8 : red 137, green 168, blue 178
+color 9 : red 59, green 120, blue 255
+color 10 : red 22, green 198, blue 12
+color 11 : red 97, green 214, blue 214
+color 12 : red 255, green 190, blue 152
+color 13 : red 180, green 0, blue 158
+color 14 : red 11, green 132, blue 148
+color 15 : red 242, green 242, blue 242
+
+color text default di 8
+color backgroun default di 2
